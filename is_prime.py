@@ -6,6 +6,6 @@ def IsPrime(A):
         if A%i==0: return "Не простое"
     return "Простое"
 def main():
-    A=int(input("Введите число: "))
+    A=int(input("Введите натуральное число: "))
     print(IsPrime(A))
 main()
