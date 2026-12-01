@@ -1,4 +1,4 @@
-def IsPrime(A):
+def IsPrime(A:int):
     if A<=1: return "Не простое"
     if A==2 or A==3: return "Простое"
     if A%2==0 or A%3==0: return "Не простое"
